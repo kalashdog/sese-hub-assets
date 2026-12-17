@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-17T08:56:47-03:00",
+  "vehicles": [
+    {
+      "id": "POLO",
+      "objectName": "MASTER_CAR_POLO",
+      "label": "Polo",
+      "file": "vehicles/polo.glb",
+      "sha256": "f0d4f34d5782b04937b6fbbffa06ed09cce0f898c1824d99819a3887acc46b32",
+      "bytes": 1252128,
+      "modellPrefixes": [
+        "R1",
+        "AW"
+      ],
+      "modellKeywords": [
+        "POLO"
+      ],
+      "default": true,
+      "openSpecs": {
+        "hood": {
+          "axis": "x",
+          "angleDeg": -40
+        },
+        "trunk": {
+          "axis": "x",
+          "angleDeg": 60
+        },
+        "door_lf": {
+          "axis": "y",
+          "angleDeg": -40
+        },
+        "door_rf": {
+          "axis": "y",
+          "angleDeg": 40
+        },
+        "door_lr": {
+          "axis": "y",
+          "angleDeg": -35
+        },
+        "door_rr": {
+          "axis": "y",
+          "angleDeg": 35
+        }
+      }
+    },
+    {
+      "id": "SAVEIRO",
+      "objectName": "MASTER_CAR_SAVEIRO",
+      "label": "Saveiro",
+      "file": "vehicles/saveiro.glb",
+      "sha256": "e2381a10a065b34173fcc8ade17c7734fbc1d5c41dfd3ea2832572c94e22e205",
+      "bytes": 1069476,
+      "modellPrefixes": [
+        "5U"
+      ],
+      "modellKeywords": [
+        "SAVEIRO"
+      ],
+      "default": false,
+      "openSpecs": {
+        "trunk": {
+          "axis": "x",
+          "angleDeg": -55
+        },
+        "door_lf": {
+          "axis": "y",
+          "angleDeg": -42
+        },
+        "door_rf": {
+          "axis": "y",
+          "angleDeg": 42
+        }
+      }
+    },
+    {
+      "id": "NIVUS",
+      "objectName": "MASTER_CAR_NIVUS",
+      "label": "Nivus",
+      "file": "vehicles/nivus.glb",
+      "sha256": "cc29a13f7554f223b6b2fa6d00ecc6dc8a5efb3f436d134f1cd5dbf007e622f5",
+      "bytes": 1092368,
+      "modellPrefixes": [
+        "CH"
+      ],
+      "modellKeywords": [
+        "NIVUS"
+      ],
+      "default": false,
+      "openSpecs": {
+        "hood": {
+          "axis": "x",
+          "angleDeg": -40
+        },
+        "trunk": {
+          "axis": "x",
+          "angleDeg": 60
+        },
+        "door_lf": {
+          "axis": "y",
+          "angleDeg": -40
+        },
+        "door_rf": {
+          "axis": "y",
+          "angleDeg": 40
+        },
+        "door_lr": {
+          "axis": "y",
+          "angleDeg": -35
+        },
+        "door_rr": {
+          "axis": "y",
+          "angleDeg": 35
+        }
+      }
+    },
+    {
+      "id": "VIRTUS",
+      "objectName": "MASTER_CAR_VIRTUS",
+      "label": "Virtus",
+      "file": "vehicles/virtus.glb",
+      "sha256": "d261ff2cfd57a6d819ea6a28b8acf76b35a1f5c107a03749b0d59d1dd2dd2e87",
+      "bytes": 1362120,
+      "modellPrefixes": [
+        "BZ"
+      ],
+      "modellKeywords": [
+        "VIRTUS"
+      ],
+      "default": false,
+      "openSpecs": {
+        "hood": {
+          "axis": "x",
+          "angleDeg": -40
+        },
+        "trunk": {
+          "axis": "x",
+          "angleDeg": 60
+        },
+        "door_lf": {
+          "axis": "y",
+          "angleDeg": -40
+        },
+        "door_rf": {
+          "axis": "y",
+          "angleDeg": 40
+        },
+        "door_lr": {
+          "axis": "y",
+          "angleDeg": -35
+        },
+        "door_rr": {
+          "axis": "y",
+          "angleDeg": 35
+        }
+      }
+    }
+  ]
+}
